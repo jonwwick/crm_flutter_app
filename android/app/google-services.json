@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "504022495560",
+    "project_id": "crm-app-bce07",
+    "storage_bucket": "crm-app-bce07.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:504022495560:android:de2ffc46aeec26f91ec37d",
+        "android_client_info": {
+          "package_name": "com.example.crm_flutter_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbCxTMVwah9YR7iRuS8NlHjSNCpaGyfHs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
